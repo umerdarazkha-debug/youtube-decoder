@@ -88,6 +88,10 @@ It prefers human-made captions and falls back to YouTube's auto-captions, with t
 - The script contacts YouTube to fetch the captions, and Claude reads the transcript in your normal session. Nothing goes to any other service.
 - Use it to learn how a video is built. Borrow the shape, never the creator's words. Check YouTube's terms before using transcripts for anything beyond your own study.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT. Use it, change it, share it.
